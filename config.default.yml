@@ -52,7 +52,6 @@ apt_pkgs:
   - ubuntu-restricted-extras  # configure the codecs necessary to play media files
   - keepassxc  # https://keepassxc.org/
   - ncdu  # Clean up disks
-  - terminator
   - gnome-tweaks  # https://gitlab.gnome.org/GNOME/gnome-tweaks
   - jq
   - libreoffice
@@ -62,7 +61,7 @@ apt_pkgs:
   - vagrant
   - python3.10-venv  # package for lazyvim and ansible lint mason package
   - gparted
-  - lazygit   #  nvim dep  FIXME: Use binary instead
+  - lazygit   #  nvim dep  FIXME: apt package is not the latest use binary instead
   - fd-find   #  fdfind command. It is a nvim dep
   - ripgrep   #  nvim dep
   - gnupg     # gpg encryption
@@ -78,6 +77,7 @@ apt_pkgs:
   - imagemagick  # dependecy for snack.Image
   - pv  # progress bar command utility
   - deja-dup # backups
+  - gir1.2-gtop-2.0 # package for vital to show storage
 
 npm_glob_pkgs:
   - tree-sitter-cli  # nvim dep
