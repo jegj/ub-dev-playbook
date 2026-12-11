@@ -50,6 +50,15 @@
         - sw
         - zsh
 
+    - name: Import oh-my-posh
+      ansible.builtin.import_tasks: tasks/curl_installer.yml
+      vars:
+        installer_url: "{{ oh_my_posh_url }}"
+        installer_creates: "{{ ansible_env.HOME }}/.local/bin/oh-my-posh"
+      tags:
+        - sw
+        - oh-my-posh
+
     - name: Import nvm
       ansible.builtin.import_tasks: tasks/curl_installer.yml
       vars:

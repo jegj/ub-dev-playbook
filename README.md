@@ -56,6 +56,7 @@ Follow [config.default.yml](./config.default.yml) for more information
 - `neovim` : Neovim installation
 - `nvm` : nvm installation
 - `pnpm` : pnpm installation
+- `oh-my-posh` : oh-my-posh prompt installation
 - `npm` : npm global packages installation
 - `zsh`: zsh shell installation & configuration
 - `tpm`: Tmux plugin manager installation

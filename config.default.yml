@@ -119,6 +119,8 @@ nvm_url: https://raw.githubusercontent.com/nvm-sh/nvm/v{{ nvm_version }}/install
 
 pnpm_url: https://get.pnpm.io/install.sh
 
+oh_my_posh_url: https://ohmyposh.dev/install.sh
+
 awscli_url: https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip
 
 zsh_url: https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/{{ ohmyzsh_ref }}/tools/install.sh
