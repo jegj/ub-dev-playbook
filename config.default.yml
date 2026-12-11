@@ -70,6 +70,7 @@ apt_pkgs:
   - luarocks  # nvim setup and plugins
   - lm-sensors  # tmux gpu/cpu temperature
   - yamllint
+  - ansible-lint
   - eza
   - bat
   - nvtop  # htop for gpu
